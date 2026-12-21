@@ -1,0 +1,11 @@
+{
+  "modelVersion": "6.26.9",
+  "name": "arkflux",
+  "version": "1.0.0",
+  "description": "ArkFlux - 本地优先的 RAG 增强多智能体问答系统",
+  "main": "",
+  "author": "ArkFlux Team",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

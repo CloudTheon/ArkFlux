@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "ArkFlux 主模块" },
+    { "name": "EntryAbility_desc", "value": "ArkFlux 智能问答" },
+    { "name": "form_desc", "value": "ArkFlux 最近问答卡片" },
+    { "name": "reason_distributed_datasync", "value": "用于发现同一华为账号下已组网的设备，同步会话与知识库元数据" }
+  ]
+}

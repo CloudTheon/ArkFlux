@@ -1,0 +1,23 @@
+{
+  "forms": [
+    {
+      "name": "ArkFluxWidget",
+      "displayName": "$string:app_name",
+      "description": "ArkFlux 最近问答卡片",
+      "src": "./ets/widget/pages/ArkFluxCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "colorMode": "auto",
+      "isDynamic": true,
+      "isDefault": true,
+      "updateEnabled": true,
+      "scheduledUpdateTime": "10:00",
+      "updateDuration": 1,
+      "defaultDimension": "2*2",
+      "supportDimensions": ["2*2", "2*4"]
+    }
+  ]
+}

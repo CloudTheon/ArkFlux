@@ -1,0 +1,15 @@
+{
+  "modelVersion": "6.26.9",
+  "dependencies": {},
+  "dependencies": {},
+  "execution": {
+    "analyze": "normal",
+    "daemon": false
+  },
+  "logging": {
+    "level": "info"
+  },
+  "debugging": {
+    "stacktrace": false
+  }
+}

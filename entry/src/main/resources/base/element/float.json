@@ -1,0 +1,6 @@
+{
+  "float": [
+    { "name": "corner_card", "value": "16vp" },
+    { "name": "corner_btn", "value": "12vp" }
+  ]
+}

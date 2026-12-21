@@ -1,0 +1,54 @@
+# ----------------------------
+# HarmonyOS / ArkTS project
+# ----------------------------
+
+# Build outputs
+/build/
+/entry/build/
+/**/build/
+/**/.preview/
+/.appanalyzer/
+
+# Hvigor
+/.hvigor/
+.hvigor/
+/.hvigor-cache/
+
+# Dependencies
+/**/oh_modules/
+/oh_modules/
+/.hvigor/dependencyMap/
+
+# Local configuration
+local.properties
+
+# ----------------------------
+# IDE
+# ----------------------------
+.idea/
+*.iml
+.iml
+*.ipr
+*.iws
+/.idea/
+
+# DevEco Studio
+.deveco/
+/.deveco/
+
+# ----------------------------
+# Logs / temp / cache
+# ----------------------------
+*.log
+**/.cache/
+.cache/
+/tmp/
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
